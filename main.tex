@@ -1,0 +1,88 @@
+\documentclass[a4paper, 10pt, twocolumn]{article}
+\raggedbottom
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amssymb}
+\usepackage{mathtools}
+\usepackage{physics}
+\usepackage{siunitx}
+
+\AtBeginDocument{\RenewCommandCopy\qty\SI}
+\ExplSyntaxOn
+\msg_redirect_name:nnn
+{ siunitx }
+{ physics-pkg }
+{ none }
+\ExplSyntaxOff
+
+\usepackage[top=2cm, bottom=2cm, left=1.5cm, right=1.5cm]{geometry}
+
+\usepackage{circuitikz}
+\usepackage{multicol} % Corretto (separato da tcolorbox)
+\usepackage{tcolorbox}
+\usepackage{float}
+\usepackage{bm}
+\usepackage{empheq}
+\usepackage{ragged2e}
+\usepackage{xcolor}
+\usepackage{fancyhdr}
+\usepackage{multirow}
+\usepackage{tikz}
+\usepackage{cancel}
+\usepackage{tabto}
+\usepackage{nicematrix}
+\usepackage{booktabs}
+\usepackage{pdfpages}
+\usepackage{subcaption}
+\usepackage{graphicx}
+\usepackage{titling}
+
+% hyperref va per ultimo
+\usepackage{hyperref}
+
+\usepackage{newtxtext, newtxmath}
+% Spaziatura e microtipografia
+\usepackage{setspace}
+\singlespacing % Usa \doublespacing o \onehalfspacing se in fase di bozza
+\usepackage{microtype}
+
+%bibliography
+\usepackage{csquotes}
+\usepackage[backend=biber, style=ieee]{biblatex}
+\addbibresource{references.bib}
+
+\allowdisplaybreaks
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=black,
+    linkbordercolor=white,
+    pdfborderstyle={/S/U/W 0},
+}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small \textit{Home Exam}}
+\fancyhead[R]{\small Matteo Zorat}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{15pt}
+
+\graphicspath{{figures/}}
+
+\title{Project Title}
+\author{Matteo Zorat}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{fancy}
+
+\input{sections/introduction}
+
+\printbibliography
+
+\end{document}
